@@ -18,6 +18,6 @@ We're looking to expand our team due to our growing workload. Our developers are
 
 **Compensation:** Hourly-based payment.
 
-If you're interested in this opportunity, feel free to contact me.
+If you're interested in this opportunity, feel free to contact me. I will have a meeting with all candidates using google meet. thank you.
 
 📧 nanawebone@outlook.com
