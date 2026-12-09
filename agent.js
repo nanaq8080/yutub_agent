@@ -1,3 +1,5 @@
+First of all, I apologize for posting an unrelated job description due to Freelancer’s platform policies. I’d like to clarify the actual project and explain what I’m looking for.
+
 **Hiring: Software Developer & Client Interview Support**
 
 I'm currently running a small independent venture rather than an established outsourcing company.
